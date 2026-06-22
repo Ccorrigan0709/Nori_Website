@@ -22,9 +22,12 @@ export default function OurStrengthsPage() {
           <h2>Selection, production, proposal, and relationship strength.</h2>
           <div className="strength-list">
             {strengths.map((strength, index) => (
-              <div className="strength" key={strength}>
+              <div className="strength" key={strength.title}>
                 <span>{String(index + 1).padStart(2, "0")}</span>
-                <p>{strength}</p>
+                <div>
+                  <h3>{strength.title}</h3>
+                  <p>{strength.text}</p>
+                </div>
               </div>
             ))}
           </div>

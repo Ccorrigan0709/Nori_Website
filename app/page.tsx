@@ -1,6 +1,6 @@
 import { BadgeCheck, Boxes, Building2, Factory, ShieldCheck } from "lucide-react";
 import { Button, SiteHeader } from "./components";
-import { products, qualitySteps, segments, stats, strengths } from "./site-data";
+import { products, qualitySteps, segments, stats } from "./site-data";
 
 export default function Home() {
   return (
@@ -66,28 +66,6 @@ export default function Home() {
               <p>{text}</p>
             </article>
           ))}
-        </div>
-      </section>
-
-      <section className="split-section">
-        <div className="split-media">
-          <img src="/images/factory-01.jpg" alt="Sekiguchi Nori production facility" />
-          <img src="/images/factory-03.jpg" alt="Nori processing equipment" />
-        </div>
-        <div className="split-copy">
-          <p className="eyebrow">Why Business Customers Choose Sekiguchi Nori</p>
-          <h2>Built through trust. Chosen for quality and reliability.</h2>
-          <div className="strength-list">
-            {strengths.map((strength, index) => (
-              <div className="strength" key={strength}>
-                <span>{String(index + 1).padStart(2, "0")}</span>
-                <p>{strength}</p>
-              </div>
-            ))}
-          </div>
-          <Button href="/our-strengths" variant="ghost">
-            View Our Strengths
-          </Button>
         </div>
       </section>
 

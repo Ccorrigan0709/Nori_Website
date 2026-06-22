@@ -59,11 +59,26 @@ export const segments: Array<{ icon: LucideIcon; title: string; text: string }> 
 ];
 
 export const strengths = [
-  "Nori selection by intended use, grade, price range, and sales channel.",
-  "Integrated processing from raw material handling to roasting, seasoning, packing, inspection, and shipping.",
-  "Experience across wholesale, retail stores, EC, foodservice, and corporate gifts.",
-  "Product proposals for quantity, package size, price range, presentation, and seasonal opportunities.",
-  "Long-standing customer relationships built through reliable service and sincere communication.",
+  {
+    title: "Expertise in Nori Selection",
+    text: "We select nori based on intended use, quality, price range, and sales channel.",
+  },
+  {
+    title: "Integrated Processing and Manufacturing",
+    text: "From raw material handling to roasting, seasoning, packaging, inspection, and shipping, we support consistent production quality.",
+  },
+  {
+    title: "Business-Use and Retail Capability",
+    text: "We understand both B2B requirements and consumer-facing products through wholesale, retail store, and EC operations.",
+  },
+  {
+    title: "Product Proposal Capability",
+    text: "We help customers think through product size, quantity, price range, packaging, retail presentation, and seasonal opportunities.",
+  },
+  {
+    title: "Long-Standing Trust",
+    text: "Sekiguchi Nori has built its business through direct relationships, reliable service, and sincere customer partnerships.",
+  },
 ];
 
 export const products = [

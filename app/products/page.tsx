@@ -1,16 +1,18 @@
-import { Button, FinalCta, PageHero, SiteHeader } from "../components";
+import { Button, FinalCta, SiteHeader } from "../components";
 import { products } from "../site-data";
+import { ProductsSlideshow } from "./products-slideshow";
 
 export default function ProductsPage() {
   return (
     <main>
       <SiteHeader />
-      <PageHero
-        eyebrow="Products"
-        title="Product categories for business and retail use."
-        copy="Each product category can be considered by usage, target customer, format, key features, possible applications, and business requirements."
-        image="/images/nori-01.jpg"
-      />
+      <section className="products-hero">
+        <ProductsSlideshow />
+        <div className="products-hero-copy">
+          <p className="eyebrow">Products</p>
+          <h1>Product categories for business and retail use.</h1>
+        </div>
+      </section>
 
       <section className="page-section">
         <div className="product-grid product-grid--full">
